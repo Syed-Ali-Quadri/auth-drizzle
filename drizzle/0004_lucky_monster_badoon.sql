@@ -1,0 +1,3 @@
+CREATE TYPE "role" AS ENUM ('USER', 'ADMIN');
+
+ALTER TABLE "users" ADD COLUMN "role" "role" DEFAULT 'USER';
